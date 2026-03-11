@@ -1,0 +1,18 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nexaGradient" x1="42" y1="34" x2="218" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67B6FF"/>
+      <stop offset="0.48" stop-color="#30E5FF"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+    <radialGradient id="nexaGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 128) rotate(90) scale(110)">
+      <stop stop-color="#30E5FF" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#30E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="72" fill="#050816"/>
+  <circle cx="128" cy="128" r="110" fill="url(#nexaGlow)"/>
+  <rect x="32" y="32" width="192" height="192" rx="56" fill="url(#nexaGradient)" fill-opacity="0.08" stroke="url(#nexaGradient)" stroke-opacity="0.28"/>
+  <path d="M72 182V74H90L152 147V74H184V182H166L104 109V182H72Z" fill="url(#nexaGradient)"/>
+  <path d="M74 72H106L184 170V182H152L74 84V72Z" fill="#D9F7FF" fill-opacity="0.12"/>
+</svg>
